@@ -1,1 +1,2 @@
 aug 2 git workshop
+git is good
